@@ -6,14 +6,13 @@
     <link rel="shorcut icon" href="img/numerique2.jpg"/>
     <title>Hello world!</title>
 </head>
+
 <body>
-
 <!--Ceci est l'en-tête de mon portfolio-->
-
     <header>
-            
+        <img class="logo" src="img/numerique2.jpg" alt="Logo">    
         <nav>
-            <ul id="Haut de page" type="none">
+            <ul id="Haut de page">
                 <li><a href="">Home</a></li>
                 <li><a href="">About</a></li>
                 <li><a href="">Work</a></li>
@@ -21,111 +20,67 @@
                 <li><a href="">Contact</a></li>
             </ul>
         </nav>
-
     </header>
 
 <!--Ceci est le corps de mon portfolio-->
 
     <main>
-
-    <img src="img/stark.jpeg" height="600" width="80%" alt="Capture d'écran">
-
-    <p>
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Optio placeat possimus quia molestias. Numquam obcaecati eum voluptatum ad, laborum
-         corrupti ratione vero asperiores animi voluptatibus iusto provident fuga repellendus eius.
-    </p>
-
-    <br>
-
+        <div class="descrip">  
+            <p>
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Optio placeat possimus quia molestias. Numquam obcaecati eum voluptatum ad, laborum
+                corrupti ratione vero asperiores animi voluptatibus iusto provident fuga repellendus eius.
+            </p>
+        </div> 
     <br>
 
     <audio src="sources/Unissons-nous(MP3_160K).mp3" controls></audio>
     <br>
-    <p>
-        C'set une vidéo sur youtube du siège de Gomycodeà Abidjan
-    </p>
+
+    <div class="video">
     <iframe width="400" height="200" src="https://www.youtube.com/embed/R6s-nLlP-d4?si=0lY-8Tes1ZlaZkO3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <p>
+        C'est une vidéo sur youtube du siège de Gomycodeà Abidjan
+    </p>
+    </div>
 
-    <h3>Langages Web front-end</h3>
-    <ul type="disc">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JAVASCRIPT</li>
-    </ul>
+    <div class="langage">
+        <h3>Langages Web front-end</h3>
+        <ul type="none">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JAVASCRIPT</li>
+        </ul>
+    </div>    
+    <div class="langage">    
+        <h3>Langages web back-end</h3>
+        <ul type="none">
+            <li>PYTHON</li>
+            <li>JAVASCRIPT</li>
+            <li>PHP</li>
+        </ul>
+    </div>
 
-    <h3>Langages web back-end</h3>
-    <ol type="I">
-        <li>PYTHON</li>
-        <li>JAVASCRIPT</li>
-        <li>PHP</li>
-    </ol>
-
-
-    <table border="1">
-        <tr>
-            <th>FIFA</th>
-            <th>UEFA</th>
-            <th>CAF</th>
-        </tr>
-
-        <tr>
-            <td>COUPE DU MONDE</td>
-            <td>EURO</td>
-            <td>CAN</td>
-        </tr>
-
-        <tr>
-            <td>ARGENTINE</td>
-            <td>ESPAGNE</td>
-            <td>COTE D'IVOIRE</td>
-        </tr>
-    </table>
-
-
-    <section>
-        <h2>Informations</h2>
-    </section>
+        <h2>Informations capitales</h2>
 
     <form action="">
         <label for="name">Nom:</label>
-            <input type="text" name="first name" placeholder="Entrez votre nom svp">
-        
-    <br>
+            <input class="input1" type="text" name="first name" placeholder="Entrez votre nom svp">
+            <br>        
+        <label for="">Prénoms:</label>
+            <input class="input2" type="text" name="last Name">
+            <br>
         <label for="number">Numéro:</label>
-            <input type="number" name="number" value="0123456789">
-    
+            <input class="input3" type="number" name="number" value="0123456789">
         <br>    
         <label for="date">Date de naissance:</label>
-            <input type="date" name="birthday">
+            <input class="input4" type="date" name="birthday">
         <br>
         <label for="">Mot de passe:</label>
-            <input type="password" name="password">
+            <input class="input5" type="password" name="password">
         <br>
-        <input type="submit" name="submit">    
-    </form>
-
-    <br>
-    <select name="" id="">
-        <option value="Dieu"> About</option>
-        <option value="Famille">Work</option>
-        <option value="Connaissance">Resume</option>
-        <option value="Argent">Contact</option>    
-    </select>
-
-    <br>
-    <textarea name="message" id="" cols="30" rows="10">Bienvenue chez Gomycode</textarea>
-
-    <br>    
-    <form action="">
-        <label for="">Prénoms:</label>
-            <input type="text" name="first Name">
-
-         <br>   
-        <label for="">Nom de famille:</label>
-            <input type="text" name="lastName">
-
-         <br>   
-        <button type="submit">Soumettez vos informations</button>    
+        <textarea name="message" id="" cols="30" rows="10">Bienvenue chez Gomycode</textarea>
+        <br> 
+        <button type="submit">Soumettez vos informations</button>   
     </form>
     </main>
 
